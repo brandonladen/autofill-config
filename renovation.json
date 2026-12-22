@@ -1,0 +1,15 @@
+{
+  "title": "Renovation Spending",
+  "currency": "KES",
+  "received": [
+    { "date": "", "from": "Money sent for the renovation", "amount": 130000, "note": "" }
+  ],
+  "expenses": [
+    { "date": "2026-12-22", "item": "Cement", "qty": "18 bags @ 900", "category": "Materials", "amount": 16200, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Tiles", "qty": "22 boxes @ 1,600", "category": "Materials", "amount": 35200, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Transport for tiles", "qty": "", "category": "Transport", "amount": 550, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Sand", "qty": "4 tonnes @ 3,600", "category": "Materials", "amount": 14400, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Transport for sand", "qty": "", "category": "Transport", "amount": 1500, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Labour", "qty": "", "category": "Labour", "amount": 300, "paid_to": "", "note": "" }
+  ]
+}
