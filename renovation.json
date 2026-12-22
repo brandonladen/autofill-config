@@ -2,16 +2,16 @@
   "title": "Renovation Spending",
   "currency": "KES",
   "received": [
-    { "date": "2026-12-21", "from": "Money sent for the renovation", "amount": 130000, "note": "" },
-    { "date": "2026-12-21", "from": "Taken for food", "amount": -2000, "note": "" },
-    { "date": "2026-12-22", "from": "Sent to Mom", "amount": -4057, "note": "4,000 + 57 transaction cost" }
+    { "date": "2026-12-21", "from": "Received", "amount": 130000, "note": "" },
+    { "date": "2026-12-21", "from": "Food", "amount": -2000, "note": "" },
+    { "date": "2026-12-22", "from": "Sent to Mom", "amount": -4000, "note": "", "fee": 57 }
   ],
   "expenses": [
-    { "date": "2026-12-21", "item": "Cement", "qty": "18 bags @ 900", "category": "Materials", "amount": 16200, "fee": 50, "paid_to": "", "note": "" },
-    { "date": "2026-12-21", "item": "Tiles", "qty": "22 boxes @ 1,600", "category": "Materials", "amount": 35200, "fee": 99, "paid_to": "", "note": "" },
-    { "date": "2026-12-21", "item": "Labour: carrying tiles", "qty": "", "category": "Labour", "amount": 550, "fee": 13, "paid_to": "", "note": "" },
+    { "date": "2026-12-21", "item": "Cement", "qty": "18 bags", "category": "Materials", "amount": 16200, "fee": 50, "paid_to": "", "note": "" },
+    { "date": "2026-12-21", "item": "Tiles", "qty": "22 boxes", "category": "Materials", "amount": 35200, "fee": 99, "paid_to": "", "note": "" },
+    { "date": "2026-12-21", "item": "Carrying tiles", "qty": "", "category": "Labour", "amount": 550, "fee": 13, "paid_to": "", "note": "" },
     { "date": "2026-12-22", "item": "Sand", "qty": "4 tonnes", "category": "Materials", "amount": 7200, "fee": 115, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Transport for sand", "qty": "", "category": "Transport", "amount": 1500, "fee": 0, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Labour: sand", "qty": "", "category": "Labour", "amount": 300, "fee": 0, "paid_to": "", "note": "" }
+    { "date": "2026-12-22", "item": "Transport sand", "qty": "", "category": "Transport", "amount": 1500, "fee": 0, "paid_to": "", "note": "" },
+    { "date": "2026-12-22", "item": "Labour sand", "qty": "", "category": "Labour", "amount": 300, "fee": 0, "paid_to": "", "note": "" }
   ]
 }
