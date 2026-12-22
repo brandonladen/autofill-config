@@ -12,6 +12,6 @@
     { "date": "2026-12-21", "item": "Labour: carrying tiles", "qty": "", "category": "Labour", "amount": 550, "fee": 13, "paid_to": "", "note": "" },
     { "date": "2026-12-22", "item": "Sand", "qty": "2 tonnes @ 3,600", "category": "Materials", "amount": 7200, "fee": 115, "paid_to": "", "note": "" },
     { "date": "2026-12-22", "item": "Transport for sand", "qty": "", "category": "Transport", "amount": 1500, "fee": 0, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Labour: sand", "qty": "250 + 50", "category": "Labour", "amount": 300, "fee": 0, "paid_to": "", "note": "" }
+    { "date": "2026-12-22", "item": "Labour: sand", "qty": "", "category": "Labour", "amount": 300, "fee": 0, "paid_to": "", "note": "" }
   ]
 }
