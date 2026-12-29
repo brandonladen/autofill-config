@@ -168,8 +168,8 @@
       "item": "Grout",
       "qty": "",
       "category": "Materials",
-      "amount": 500,
-      "fee": 7,
+      "amount": 950,
+      "fee": 14,
       "paid_to": "",
       "note": ""
     },
@@ -180,16 +180,6 @@
       "category": "Labour",
       "amount": 5000,
       "fee": 78,
-      "paid_to": "",
-      "note": ""
-    },
-    {
-      "date": "2026-12-29",
-      "item": "Grout",
-      "qty": "",
-      "category": "Materials",
-      "amount": 450,
-      "fee": 7,
       "paid_to": "",
       "note": ""
     },
