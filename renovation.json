@@ -192,6 +192,16 @@
       "fee": 7,
       "paid_to": "",
       "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Cement",
+      "qty": "",
+      "category": "Materials",
+      "amount": 5400,
+      "fee": 50,
+      "paid_to": "",
+      "note": ""
     }
   ]
 }
