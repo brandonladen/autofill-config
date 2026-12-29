@@ -2,18 +2,176 @@
   "title": "Renovation Spending",
   "currency": "KES",
   "received": [
-    { "date": "2026-12-21", "from": "Received", "amount": 130000, "note": "" },
-    { "date": "2026-12-21", "from": "Food", "amount": -2000, "note": "" },
-    { "date": "2026-12-22", "from": "Sent to Mom", "amount": -4000, "note": "", "fee": 57 }
+    {
+      "date": "2026-12-21",
+      "from": "Received",
+      "amount": 130000,
+      "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "from": "Food",
+      "amount": -2000,
+      "note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "from": "Sent to Mom",
+      "amount": -4000,
+      "note": "",
+      "fee": 57
+    }
   ],
   "expenses": [
-    { "date": "2026-12-21", "item": "Cement", "qty": "18 bags", "category": "Materials", "amount": 16200, "fee": 50, "paid_to": "", "note": "" },
-    { "date": "2026-12-21", "item": "Tiles", "qty": "22 boxes", "category": "Materials", "amount": 35200, "fee": 99, "paid_to": "", "note": "" },
-    { "date": "2026-12-21", "item": "Carrying tiles", "qty": "", "category": "Labour", "amount": 550, "fee": 13, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Sand", "qty": "4 tonnes", "category": "Materials", "amount": 7200, "fee": 115, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Transport sand", "qty": "", "category": "Transport", "amount": 1500, "fee": 0, "paid_to": "", "note": "" },
-    { "date": "2026-12-22", "item": "Labour sand", "qty": "", "category": "Labour", "amount": 300, "fee": 0, "paid_to": "", "note": "" },
-    { "date": "2026-12-24", "item": "White wash", "qty": "2 bags (25 kg)", "category": "Materials", "amount": 1600, "fee": 40, "paid_to": "", "note": "800 per bag" },
-    { "date": "2026-12-24", "item": "Transport white wash", "qty": "", "category": "Transport", "amount": 150, "fee": 0, "paid_to": "", "note": "" }
+    {
+      "date": "2026-12-21",
+      "item": "Cement",
+      "qty": "18 bags",
+      "category": "Materials",
+      "amount": 16200,
+      "fee": 50,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "item": "Tiles",
+      "qty": "22 boxes",
+      "category": "Materials",
+      "amount": 35200,
+      "fee": 99,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "item": "Carrying tiles",
+      "qty": "",
+      "category": "Labour",
+      "amount": 550,
+      "fee": 13,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "item": "Sand",
+      "qty": "4 tonnes",
+      "category": "Materials",
+      "amount": 7200,
+      "fee": 115,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "item": "Transport sand",
+      "qty": "",
+      "category": "Transport",
+      "amount": 1500,
+      "fee": 0,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "item": "Labour sand",
+      "qty": "",
+      "category": "Labour",
+      "amount": 300,
+      "fee": 0,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-24",
+      "item": "White wash",
+      "qty": "2 bags (25 kg)",
+      "category": "Materials",
+      "amount": 1600,
+      "fee": 40,
+      "paid_to": "",
+      "note": "800 per bag"
+    },
+    {
+      "date": "2026-12-24",
+      "item": "Transport white wash",
+      "qty": "",
+      "category": "Transport",
+      "amount": 150,
+      "fee": 0,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "New tap and bulb holder, fixing the tap",
+      "qty": "",
+      "category": "Materials",
+      "amount": 680,
+      "fee": 13,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Labour",
+      "qty": "",
+      "category": "Labour",
+      "amount": 5000,
+      "fee": 57,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Labour",
+      "qty": "",
+      "category": "Labour",
+      "amount": 5000,
+      "fee": 57,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Wheelbarrow hire",
+      "qty": "",
+      "category": "Equipment",
+      "amount": 400,
+      "fee": 7,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Wheelbarrow repair",
+      "qty": "",
+      "category": "Equipment",
+      "amount": 200,
+      "fee": 7,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Transport wheelbarrow",
+      "qty": "",
+      "category": "Transport",
+      "amount": 100,
+      "fee": 0,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Grout",
+      "qty": "",
+      "category": "Materials",
+      "amount": 500,
+      "fee": 7,
+      "paid_to": "",
+      "note": ""
+    }
   ]
 }
