@@ -172,6 +172,26 @@
       "fee": 7,
       "paid_to": "",
       "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Tiles labour",
+      "qty": "",
+      "category": "Labour",
+      "amount": 5500,
+      "fee": 78,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "item": "Grout",
+      "qty": "",
+      "category": "Materials",
+      "amount": 450,
+      "fee": 7,
+      "paid_to": "",
+      "note": ""
     }
   ]
 }
