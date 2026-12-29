@@ -186,12 +186,12 @@
     {
       "date": "2026-12-29",
       "item": "Cement",
-      "qty": "",
+      "qty": "6 bags",
       "category": "Materials",
       "amount": 5400,
       "fee": 50,
       "paid_to": "",
-      "note": ""
+      "note": "900 per bag"
     }
   ]
 }
