@@ -138,7 +138,7 @@
       "item": "Wheelbarrow hire",
       "qty": "",
       "category": "Equipment",
-      "amount": 400,
+      "amount": 500,
       "fee": 7,
       "paid_to": "",
       "note": ""
@@ -148,10 +148,10 @@
       "item": "Wheelbarrow repair",
       "qty": "",
       "category": "Equipment",
-      "amount": 200,
+      "amount": 300,
       "fee": 7,
       "paid_to": "",
-      "note": ""
+      "note": "broke again, repaired twice"
     },
     {
       "date": "2026-12-29",
@@ -192,6 +192,16 @@
       "fee": 50,
       "paid_to": "",
       "note": "900 per bag"
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Iron sheets, paint, roofing nails, silicone",
+      "qty": "4 iron sheets (30 gauge: 2 x 2.5 m, 2 x 2 m), 5 cans paint, 1 kg roofing nails, silicone",
+      "category": "Materials",
+      "amount": 13400,
+      "fee": 57,
+      "paid_to": "",
+      "note": ""
     }
   ]
 }
