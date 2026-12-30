@@ -195,12 +195,62 @@
     },
     {
       "date": "2026-12-30",
-      "item": "Iron sheets, paint, roofing nails, silicone",
-      "qty": "4 iron sheets (30 gauge: 2 x 2.5 m, 2 x 2 m), 5 cans paint, 1 kg roofing nails, silicone",
+      "item": "Paint, Dura base cream (4 L)",
+      "qty": "3 cans",
       "category": "Materials",
-      "amount": 13400,
+      "amount": 8700,
       "fee": 57,
-      "paid_to": "",
+      "paid_to": "Placido Hardware, Eldoret",
+      "note": "2,900 per can; one M-Pesa payment of 13,400 for all Placido items"
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Paint, white (4 L)",
+      "qty": "2 cans",
+      "category": "Materials",
+      "amount": 1100,
+      "fee": 0,
+      "paid_to": "Placido Hardware, Eldoret",
+      "note": "550 per can"
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Iron sheets 2.5 m (aluzinc, 30 gauge)",
+      "qty": "2 sheets",
+      "category": "Materials",
+      "amount": 1700,
+      "fee": 0,
+      "paid_to": "Placido Hardware, Eldoret",
+      "note": "850 per sheet"
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Iron sheets 2.0 m (aluzinc, 30 gauge)",
+      "qty": "2 sheets",
+      "category": "Materials",
+      "amount": 1360,
+      "fee": 0,
+      "paid_to": "Placido Hardware, Eldoret",
+      "note": "680 per sheet"
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Silicone, black (330 ml)",
+      "qty": "1 tube",
+      "category": "Materials",
+      "amount": 300,
+      "fee": 0,
+      "paid_to": "Placido Hardware, Eldoret",
+      "note": ""
+    },
+    {
+      "date": "2026-12-30",
+      "item": "Roofing nails 2.5\"",
+      "qty": "1 kg",
+      "category": "Materials",
+      "amount": 240,
+      "fee": 0,
+      "paid_to": "Placido Hardware, Eldoret",
       "note": ""
     }
   ]
