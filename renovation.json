@@ -20,6 +20,41 @@
       "amount": -4000,
       "note": "",
       "fee": 57
+    },
+    {
+      "date": "2026-12-31",
+      "from": "Drugs: hydrochlorothiazide 50 mg, 3 boxes",
+      "amount": -1500,
+      "note": "1,650 paid with the 150 transport there",
+      "fee": 0
+    },
+    {
+      "date": "2026-12-31",
+      "from": "Transport to buy drugs",
+      "amount": -150,
+      "note": "",
+      "fee": 0
+    },
+    {
+      "date": "2026-12-31",
+      "from": "Transport to check another drug",
+      "amount": -250,
+      "note": "",
+      "fee": 0
+    },
+    {
+      "date": "2027-01-02",
+      "from": "Sent to Ted",
+      "amount": -2500,
+      "note": "",
+      "fee": 33
+    },
+    {
+      "date": "2027-01-02",
+      "from": "Sent to me",
+      "amount": -2500,
+      "note": "to my own phone, no fee",
+      "fee": 0
     }
   ],
   "expenses": [
@@ -251,6 +286,36 @@
       "amount": 240,
       "fee": 0,
       "paid_to": "Placido Hardware, Eldoret",
+      "note": ""
+    },
+    {
+      "date": "2027-01-01",
+      "item": "Labour",
+      "qty": "",
+      "category": "Labour",
+      "amount": 3000,
+      "fee": 53,
+      "paid_to": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-01",
+      "item": "Cement",
+      "qty": "4 bags",
+      "category": "Materials",
+      "amount": 3600,
+      "fee": 0,
+      "paid_to": "",
+      "note": "900 per bag"
+    },
+    {
+      "date": "2027-01-01",
+      "item": "Transport cement",
+      "qty": "",
+      "category": "Transport",
+      "amount": 450,
+      "fee": 0,
+      "paid_to": "",
       "note": ""
     }
   ]
